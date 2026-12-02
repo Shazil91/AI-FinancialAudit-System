@@ -1,0 +1,121 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Local data
+qdrant_storage/
+*.db
+*.sqlite
+*.sqlite3
+test_files/
+
+# Generated financial report
+FY2025_Financial_Audit_Report.pdf
+
+# Temporary files
+*.tmp
+*.log
+
+create_production_owner.py
+
+# Local logs and data
+data/
+*.log
+
+# Old backups
+backup_transaction_review/
+
+# Local test documents and generated reports
+test_files/
+FY2025_Financial_Audit_Report.pdf
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Sensitive administrative scripts
+create_production_owner.py
+create_humantek_main.py
+create_owner.py
+reset_demo_password.py
+reset_main_password.py
+
+# Local logs and data
+data/
+*.log
+
+# Local backups
+backup_transaction_review/
+
+# Local test documents
+test_files/
+
+# Personal practice and administrative scripts
+python.py
+create_owner.py
+create_humantek_main.py
+reset_demo_password.py
+reset_main_password.py
+
+# Local logs and data
+data/
+backup_transaction_review/
+
+# Local backups and test files
+simulation_review.txt
+
+# Local database and demo utilities
+check_database.py
+check_demo_document.py
+check_period_usage.py
+create_demo_data.py
+reprocess_demo_document.py
+verify_financial_statement.py
+
+# Personal practice
+python.py
+
+# Accidental backup/duplicate
+generate_fy2025_report.pynotepad generate_fy2025_report.py
+
+# Internal backups
+app/service/audit_report_backup.py
+
+# Financial report generation utility
+generate_fy2025_report.py
+
+# Root-level manual test scripts
+test_candidate_persistence_manual.py
+test_document_classification_schema.py
+test_gemini_classification.py
+test_gemini_connection.py
+test_transaction_classification_manual.py
+test_transaction_reconciliation_manual.py
+
+# Empty accidental file
+transaction_classification_service.py
+
+# Local Qdrant and document testing utilities
+test/debug_qdrant.py
+test/index_test_document.py
+test/process_test_document.py
+test/register_test_document.py
+test/run_document_qa_api.py
